@@ -9,36 +9,42 @@ const stats = [
 
 const HeroSection = () => {
   return (
-    <section className="bg-hero text-hero-foreground pt-28 pb-16 px-6 relative overflow-hidden">
+    <section className="bg-hero text-hero-foreground pt-32 pb-20 px-6 relative overflow-hidden min-h-[90vh]">
       <div className="max-w-7xl mx-auto relative">
         {/* Breadcrumb */}
-        <div className="flex items-center gap-2 text-xs text-hero-foreground/50 mb-6">
-          <span className="text-primary">● CLEVA SUMMIT</span>
-          <span>/</span>
-          <span>2026 ●</span>
+        <div className="flex items-center gap-2 text-xs tracking-widest mb-8">
+          <span className="text-primary">•</span>
+          <span className="text-primary font-semibold">GLOBAL SUMMIT</span>
+          <span className="text-primary">·</span>
+          <span className="text-primary font-semibold">2026</span>
+          <span className="text-primary">•</span>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-start justify-between gap-12">
-          <div className="max-w-xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-display italic leading-tight mb-6">
-              When Bold, Relentless Ideas Come Together, Greatness Happens.
-            </h1>
-            <p className="text-hero-foreground/60 text-sm md:text-base max-w-md leading-relaxed">
-              A meeting point, annual convening Black founders, investors, and policymakers across Africa, Europe, and North America.
-            </p>
-          </div>
-
-          <div className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 flex-shrink-0">
+        <div className="relative">
+          {/* 3D Image - positioned absolutely on the right */}
+          <div className="hidden lg:block absolute -right-16 -top-16 w-[500px] h-[600px]">
             <img src={hero3d} alt="3D Magnifying Glass" className="w-full h-full object-contain" />
           </div>
+
+          <div className="max-w-3xl relative z-10">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-display font-normal leading-[1.05] mb-8 tracking-tight">
+              When Bold, Relentless Ideas Come Together, Greatness Happens.
+            </h1>
+            <p className="text-hero-foreground/50 text-base md:text-lg max-w-xl leading-relaxed">
+              A rotating global summit uniting Black founders, investors, and policymakers across Africa, Europe, and North America.
+            </p>
+          </div>
         </div>
 
+        {/* Divider line */}
+        <div className="mt-14 mb-10 h-px bg-gradient-to-r from-primary/60 via-primary/30 to-transparent max-w-4xl" />
+
         {/* Stats */}
-        <div className="flex flex-wrap gap-8 md:gap-16 mt-12">
+        <div className="flex flex-wrap gap-12 md:gap-20">
           {stats.map((stat) => (
-            <div key={stat.label}>
-              <div className="text-3xl md:text-4xl font-bold text-primary">{stat.value}</div>
-              <div className="text-xs text-hero-foreground/50 mt-1">{stat.label}</div>
+            <div key={stat.label} className="text-center">
+              <div className="text-4xl md:text-5xl font-bold text-primary tracking-tight">{stat.value}</div>
+              <div className="text-xs text-hero-foreground/40 mt-2 tracking-wide">{stat.label}</div>
             </div>
           ))}
         </div>
