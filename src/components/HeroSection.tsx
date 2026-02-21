@@ -1,4 +1,4 @@
-import hero3d from "@/assets/hero-3d.png";
+import hero3d from "@/assets/summitHero.png";
 
 const stats = [
   { value: "100+", label: "Founders & Professionals" },
@@ -23,7 +23,11 @@ const HeroSection = () => {
         <div className="relative">
           {/* 3D Image - positioned absolutely on the right */}
           <div className="hidden lg:block absolute -right-16 -top-16 w-[500px] h-[600px]">
-            <img src={hero3d} alt="3D Magnifying Glass" className="w-full h-full object-contain" />
+            <img
+              src={hero3d}
+              alt="3D Magnifying Glass"
+              className="w-full h-full object-contain"
+            />
           </div>
 
           <div className="max-w-3xl relative z-10">
@@ -31,7 +35,8 @@ const HeroSection = () => {
               When Bold, Relentless Ideas Come Together, Greatness Happens.
             </h1>
             <p className="text-hero-foreground/50 text-base md:text-lg max-w-xl leading-relaxed">
-              A rotating global summit uniting Black founders, investors, and policymakers across Africa, Europe, and North America.
+              A rotating global summit uniting Black founders, investors, and
+              policymakers across Africa, Europe, and North America.
             </p>
           </div>
         </div>
@@ -43,8 +48,12 @@ const HeroSection = () => {
         <div className="flex flex-wrap gap-12 md:gap-20">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
-              <div className="text-4xl md:text-5xl font-bold text-primary tracking-tight">{stat.value}</div>
-              <div className="text-xs text-hero-foreground/40 mt-2 tracking-wide">{stat.label}</div>
+              <div className="text-4xl md:text-5xl font-bold text-primary tracking-tight">
+                {stat.value}
+              </div>
+              <div className="text-xs text-hero-foreground/40 mt-2 tracking-wide">
+                {stat.label}
+              </div>
             </div>
           ))}
         </div>

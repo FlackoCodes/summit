@@ -14,8 +14,12 @@ const Navbar = () => {
         </div>
 
         <div className="hidden md:flex items-center gap-8 text-sm text-hero-foreground/70 font-body">
-          <a href="#" className="hover:text-hero-foreground transition-colors">Join Community</a>
-          <a href="#" className="hover:text-hero-foreground transition-colors">2026 Editions</a>
+          <a href="#" className="hover:text-hero-foreground transition-colors">
+            Join Community
+          </a>
+          <a href="#" className="hover:text-hero-foreground transition-colors">
+            2026 Editions
+          </a>
           <a
             href="#"
             className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full text-sm font-medium hover:opacity-90 transition-opacity"
@@ -36,7 +40,10 @@ const Navbar = () => {
         <div className="md:hidden bg-hero px-6 pb-4 flex flex-col gap-4 text-hero-foreground/70 text-sm font-body">
           <a href="#">Join Community</a>
           <a href="#">2026 Editions</a>
-          <a href="#" className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full text-sm font-medium text-center">
+          <a
+            href="#"
+            className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full text-sm font-medium text-center"
+          >
             Investors →
           </a>
         </div>

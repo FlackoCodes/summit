@@ -1,19 +1,21 @@
 import { Twitter, Youtube, Globe } from "lucide-react";
 
 const Footer = () => {
+  const currentYear = new Date().getFullYear();
+
   return (
-    <footer className="bg-hero text-hero-foreground py-10 px-6">
+    <footer className="bg-[#E5E7EB] text-[#374151] py-10 px-6">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
             <span className="font-display italic text-lg font-bold">
               Cleva<span className="text-primary">Summit</span>
             </span>
-            <p className="text-hero-foreground/50 text-xs mt-2 max-w-sm">
+            <p className="text-[#374151] text-xs mt-2 max-w-sm">
               Connecting fragmented ecosystems to unlock global wealth.
             </p>
-            <p className="text-hero-foreground/30 text-xs mt-4">
-              © Copyright © 2025. All rights reserved.
+            <p className="text-[#374151] text-xs mt-4">
+              © Copyright © {currentYear} All rights reserved.
             </p>
           </div>
 
@@ -30,13 +32,22 @@ const Footer = () => {
               </button>
             </div>
             <div className="flex gap-3 mt-2">
-              <a href="#" className="text-hero-foreground/50 hover:text-primary transition-colors">
+              <a
+                href="#"
+                className="text-[#374151] hover:text-primary transition-colors"
+              >
                 <Twitter size={18} />
               </a>
-              <a href="#" className="text-hero-foreground/50 hover:text-primary transition-colors">
+              <a
+                href="#"
+                className="text-[#374151] hover:text-primary transition-colors"
+              >
                 <Youtube size={18} />
               </a>
-              <a href="#" className="text-hero-foreground/50 hover:text-primary transition-colors">
+              <a
+                href="#"
+                className="text-[#374151] hover:text-primary transition-colors"
+              >
                 <Globe size={18} />
               </a>
             </div>
